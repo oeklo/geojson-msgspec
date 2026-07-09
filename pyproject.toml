@@ -1,6 +1,6 @@
 [project]
 name = "geojson-msgspec"
-version = "1.0.0"
+version = "1.1.0"
 description = "msgspec GeoJSON model"
 readme = "README.rst"
 requires-python = ">=3.10"
