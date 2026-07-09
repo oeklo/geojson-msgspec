@@ -5,6 +5,10 @@ from typing import Optional, Union
 import msgspec
 
 Position = tuple[float, float]
+"""
+Point coordinates are in x, y order (easting, northing for projected coordinates,
+longitude, and latitude for geographic coordinates)
+"""
 
 
 # Define the 7 standard Geometry types.
