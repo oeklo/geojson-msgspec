@@ -1,5 +1,4 @@
-This project contains code published as an example in the `msgspec project <https://jcristharif.com/msgspec/>`
-backported to python 3.8.
+This project contains code published as an example in the `msgspec project <https://jcristharif.com/msgspec/>`.
 
 GeoJSON
 =======
