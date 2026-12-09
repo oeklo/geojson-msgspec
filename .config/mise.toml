@@ -1,5 +1,6 @@
 [tools]
-python = "3.15"
+"pipx:pre-commit" = { version = "4.7", uvx_args = "--python 3.11" }
+python = ["3.15", "3.11"]
 ruff = "0.17"
 uv = "0.13"
 
